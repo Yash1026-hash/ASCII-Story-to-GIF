@@ -1,0 +1,2 @@
+\
+commit and push the readme and crate a log an entire session the readme
